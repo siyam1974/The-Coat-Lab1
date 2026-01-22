@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE COAT LAB | Bespoke Outerwear</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Importing a premium looking font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">THE COAT LAB</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Campaign</a></li>
+            <li><a href="#customizer">Customize</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <div class="cart-icon">BAG (0)</div>
+    </nav>
+
+    <!-- HERO SECTION (The "Zara" Vibe) -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>THE LONDON TRENCH</h1>
+            <p>Made to Measure. Exclusively Yours.</p>
+            <a href="#customizer" class="btn-main">START DESIGNING</a>
+        </div>
+    </section>
+
+    <!-- CUSTOMIZER SECTION -->
+    <section id="customizer" class="customizer-container">
+        
+        <!-- Left: The Visual -->
+        <div class="product-preview">
+            <img id="main-coat-image" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=1000&auto=format&fit=crop" alt="Custom Coat">
+            <div class="image-overlay">
+                <span>VIEW 360°</span>
+            </div>
+        </div>
+
+        <!-- Right: The Controls -->
+        <div class="product-controls">
+            <div class="product-header">
+                <span class="collection-tag">FW // 2026 COLLECTION</span>
+                <h2>The Signature Overcoat</h2>
+                <p class="price" id="total-price">$450.00</p>
+                <p class="description">Italian wool blend. Hand-finished details. Tailored to your exact measurements.</p>
+            </div>
+
+            <!-- Step 1: Fabric Selection -->
+            <div class="control-group">
+                <label>01. SELECT FABRIC</label>
+                <div class="options-grid">
+                    <button class="option-btn active" onclick="selectOption('fabric', 'camel', 450, this)">
+                        <span class="color-dot" style="background-color: #C19A6B;"></span> Camel Wool
+                    </button>
+                    <button class="option-btn" onclick="selectOption('fabric', 'charcoal', 450, this)">
+                        <span class="color-dot" style="background-color: #333;"></span> Charcoal
+                    </button>
+                    <button class="option-btn" onclick="selectOption('fabric', 'black', 450, this)">
+                        <span class="color-dot" style="background-color: #000;"></span> Midnight
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Length -->
+            <div class="control-group">
+                <label>02. COAT LENGTH</label>
+                <div class="options-row">
+                    <button class="size-btn active" onclick="selectTextOption(this)">Standard</button>
+                    <button class="size-btn" onclick="selectTextOption(this)">Long (+2")</button>
+                    <button class="size-btn" onclick="selectTextOption(this)">Cropped</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Measurements -->
+            <div class="control-group">
+                <label>03. YOUR MEASUREMENTS (INCHES)</label>
+                <div class="input-row">
+                    <input type="number" placeholder="Height (cm)">
+                    <input type="number" placeholder="Chest">
+                    <input type="number" placeholder="Sleeve">
+                </div>
+                <a href="#" class="sizing-guide-link">How to measure?</a>
+            </div>
+
+            <div class="action-area">
+                <button class="btn-add">ADD TO CART — <span id="btn-price">$450.00</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-col">
+            <h4>HELP</h4>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+        </div>
+        <div class="footer-col">
+            <h4>COMPANY</h4>
+            <a href="#">Our Story</a>
+            <a href="#">Sustainability</a>
+        </div>
+        <div class="footer-newsletter">
+            <h4>JOIN THE LAB</h4>
+            <input type="email" placeholder="ENTER YOUR EMAIL">
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
